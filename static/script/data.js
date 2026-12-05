@@ -34,6 +34,15 @@ const SITE_DATA = {
             tags: ["ESP32", "MQTT", "JS"],
             description: "ESP32 indoor environmental telemetry and dashboard",
             hidden: false
+        },
+        {
+            title: "Dice",
+            url: "https://bynjerl.github.io/DiceApp/",
+            repo: "https://github.com/BynJerL/DiceApp",
+            description: "A simple dice game",
+            category: "Misc Project",
+            tags: ["HTML", "CSS", "JS"],
+            hidden: false
         }
     ],
     socials: [
