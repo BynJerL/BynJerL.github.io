@@ -7,12 +7,27 @@
     <link rel="stylesheet" href="static/style/style.css">
 </head>
 <body>
-    <h3>Project</h3>
+    <header>
+        <h1>BynJerL</h1>
+        <p class="subtitle">Computer Engineering Graduate. Computer Enthusiast and Hobbyist. Focus on Embedded System application</p>
+    </header>
+
+    <div class="section-header">
+        <h3>Project</h3>
+        <div class="filter-controls">
+            <label for="category-filter">Filter:</label>
+            <select id="category-filter">
+                <option value="All">All</option>
+            </select>
+        </div>
+    </div>
+
     <table>
         <thead>
             <tr>
                 <th>Project Name</th>
                 <th>Category</th>
+                <th>Tech</th>
                 <th>Description</th>
             </tr>
         </thead>
