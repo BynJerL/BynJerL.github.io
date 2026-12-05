@@ -2,22 +2,34 @@ document.addEventListener("DOMContentLoaded", () => {
     const projectList = document.getElementById("project-list");
     const socialList = document.getElementById("social-list");
 
+    // Sort projects alphabetically by title (A–Z)
     const sortedProjects = [...SITE_DATA.projects].sort((a, b) =>
         a.title.localeCompare(b.title, undefined, { sensitivity: "base" })
     );
 
-    // Render Projects
+    // Render Projects into Table Rows
     sortedProjects.forEach(project => {
-        const li = document.createElement("li");
+        const tr = document.createElement("tr");
+
+        // Column 1: Project Link
+        const tdTitle = document.createElement("td");
         const a = document.createElement("a");
-        
         a.href = project.url;
         a.textContent = project.title;
-        
-        if (project.description) a.title = project.description; 
+        tdTitle.appendChild(a);
 
-        li.appendChild(a);
-        projectList.appendChild(li);
+        // Column 2: Category
+        const tdCategory = document.createElement("td");
+        tdCategory.textContent = project.category || "Misc";
+
+        // Column 3: Description
+        const tdDesc = document.createElement("td");
+        tdDesc.textContent = project.description || "";
+
+        tr.appendChild(tdTitle);
+        tr.appendChild(tdCategory);
+        tr.appendChild(tdDesc);
+        projectList.appendChild(tr);
     });
 
     // Render External Links
@@ -27,7 +39,7 @@ document.addEventListener("DOMContentLoaded", () => {
         
         a.href = link.url;
         a.textContent = link.name;
-        a.target = "_blank"; // Opens external profiles in a new tab
+        a.target = "_blank";
         a.rel = "noopener noreferrer";
 
         li.appendChild(a);

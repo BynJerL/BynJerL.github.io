@@ -20,6 +20,12 @@ const SITE_DATA = {
             description: "Card game. Predict how many times you will win on one game session",
             category: "Misc Project",
             tags: ["HTML", "CSS", "JS"]
+        },
+        {
+            title: "IoT Room Air Quality Logger", 
+            url: "https://github.com/BynJerL/IoT-Room-Air-Quality-Logger",
+            category: "IoT",
+            description: "ESP32 indoor environmental telemetry and dashboard"
         }
     ],
     socials: [
